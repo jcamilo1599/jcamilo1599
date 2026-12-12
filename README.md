@@ -30,4 +30,4 @@ He publicado **32 apps**. Hay 27 en [App Store](https://apps.apple.com/developer
 - **Servicios y datos** · Spring Boot, Go, Python, Node.js, MySQL, Firebase y AWS.
 - **Web** · TypeScript, React, Next.js y p5.js.
 
-[Artículos en Medium](https://medium.com/@ochoa15) · [Tutoriales en YouTube](https://www.youtube.com/@juan-camilo) · [Coursera](https://www.coursera.org/learner/juan15) · [Patreon](https://www.patreon.com/cw/juan_camilo)
+[Artículos en Medium](https://medium.com/@ochoa15) · [Tutoriales en YouTube](https://www.youtube.com/@juan-camilo) · [Coursera](https://www.coursera.org/learner/juan15)
