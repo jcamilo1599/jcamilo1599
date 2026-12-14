@@ -6,27 +6,17 @@ Desarrollé todas las aplicaciones que ves en este perfil. Trabajo principalment
 
 [Portafolio](https://juandevhub.vercel.app/) · [App Store](https://apps.apple.com/developer/juan-camilo-marin-ochoa/id1596861993) · [Google Play](https://play.google.com/store/apps/dev?id=6138656461439292669) · [LinkedIn](https://www.linkedin.com/in/juan15/) · [jmarin1599@icloud.com](mailto:jmarin1599@icloud.com)
 
-## Faacil · Mi proyecto principal
-
-<a href="https://faacil.com/solutions"><img align="left" src="https://faacil.com/images/apps/faacil.webp" width="84" height="84" alt="Faacil"></a>
-
-Creé **Faacil** para que las inmobiliarias gestionen sus arriendos. Pueden registrar inmuebles, consultar los contratos y seguir los cobros de cada mes por inquilino y propietario.
-
-[Conocer Faacil](https://faacil.com/solutions) · [App Store](https://apps.apple.com/app/id6755741637) · [Google Play](https://play.google.com/store/apps/details?id=com.faacil.app)
-
-<br clear="left">
-
 ## Aplicaciones destacadas
 
 | App | Qué puedes hacer |
 | :---: | :--- |
+| <img src="https://faacil.com/images/apps/faacil.webp" width="54" height="54" alt=""> | **[Faacil](https://faacil.com/solutions)** · *Mi proyecto principal* · [App Store](https://apps.apple.com/app/id6755741637) · [Google Play](https://play.google.com/store/apps/details?id=com.faacil.app)<br>Registra inmuebles, consulta contratos de arrendamiento y lleva el control de los cobros de cada mes por inquilino y propietario. |
 | <img src="https://faacil.com/images/apps/adminsoft.png" width="54" height="54" alt=""> | **[AdminSoft](https://faacil.com/apps#admin)** · [Google Play](https://play.google.com/store/apps/details?id=com.faacil.admin_soft)<br>Gestiona visitas, paquetes y cuotas de un conjunto residencial. Como residente, puedes autorizar ingresos y consultar tus solicitudes. |
 | <img src="https://faacil.com/images/apps/healzy.webp" width="54" height="54" alt=""> | **[Healzy](https://faacil.com/apps#healzy)** · [App Store](https://apps.apple.com/app/id6760003717)<br>Lleva un diario de síntomas, dolor, medicamentos y signos vitales. Prepara un informe para tu próxima consulta y conversa con Healzy AI. |
 | <img src="https://faacil.com/images/apps/express.webp" width="54" height="54" alt=""> | **[Express Yourself Openly](https://faacil.com/apps#express)** · [App Store](https://apps.apple.com/app/id6642673119)<br>Elige pictogramas, fotos o grabaciones para expresar cómo te sientes, pedir ayuda o comunicar una necesidad en voz alta. |
 | <img src="https://faacil.com/images/apps/aerum.png" width="54" height="54" alt=""> | **[Aerum](https://faacil.com/apps#aerum)** · [Google Play](https://play.google.com/store/apps/details?id=com.faacil.aerum)<br>Ayuda a los adultos que quieren reducir o dejar la nicotina a identificar cuándo consumen y seguir un plan gradual. |
 | <img src="https://faacil.com/images/apps/satiera.png" width="54" height="54" alt=""> | **[Satiera](https://faacil.com/apps#satiera)**<br>Registra tus inyecciones de GLP-1, el sitio de aplicación, el peso y los síntomas entre dosis para comentarlos en consulta. |
 | <img src="https://faacil.com/images/apps/scanner.webp" width="54" height="54" alt=""> | **[Faacil: Escáner de identidad](https://faacil.com/apps#scanner)** · [App Store](https://apps.apple.com/app/id6758981769)<br>Lee la zona de lectura mecánica (MRZ) de un documento y compara los datos con los del chip del pasaporte mediante NFC. |
-| <img src="https://faacil.com/images/apps/sumito.png" width="54" height="54" alt=""> | **[Sumito: Juegos de Matemáticas](https://faacil.com/apps#sumito)** · [App Store](https://apps.apple.com/app/id6479538704) · [Google Play](https://play.google.com/store/apps/details?id=com.faacil.mathgame)<br>Practica sumas, restas, multiplicaciones y divisiones con juegos de cálculo mental por niveles. |
 
 ## Otras aplicaciones
 
@@ -70,6 +60,7 @@ Creé **Faacil** para que las inmobiliarias gestionen sus arriendos. Pueden regi
 | App | Qué puedes hacer |
 | :---: | :--- |
 | <img src="https://faacil.com/images/apps/billiards.webp" width="36" height="36" alt=""> | **[Control de Puntos de Billar](https://faacil.com/apps#billiards)**<br>Lleva el marcador de una partida de billar y repasa las jugadas en video. |
+| <img src="https://faacil.com/images/apps/sumito.png" width="36" height="36" alt=""> | **[Sumito: Juegos de Matemáticas](https://faacil.com/apps#sumito)**<br>Practica sumas, restas, multiplicaciones y divisiones con juegos de cálculo mental por niveles. |
 | <img src="https://faacil.com/images/apps/vector.webp" width="36" height="36" alt=""> | **[Vector Out](https://faacil.com/apps#vector)**<br>Elige qué flecha mover primero para despejar el tablero sin bloquear las demás. |
 | <img src="https://faacil.com/images/apps/bloqua.webp" width="36" height="36" alt=""> | **[Bloqua](https://faacil.com/apps#bloqua)**<br>Gira las parcelas para conectar los canales y llevar agua a todo el jardín. |
 | <img src="https://faacil.com/images/apps/minesweeper.webp" width="36" height="36" alt=""> | **[Minesweeper1990](https://faacil.com/apps#minesweeper)**<br>Usa las pistas numéricas para localizar las minas y descubrir las casillas seguras. |
